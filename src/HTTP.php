@@ -119,6 +119,8 @@ class HTTP {
 	 * @param integer                                  $status  The response status.
 	 * @param array<string, string>                    $headers The response headers.
 	 *
+	 * @phpstan-param int<100, 599> $status
+	 *
 	 * @return WP_HTTP_Response A WordPress HTTP response object holding the given data, status and headers.
 	 */
 	public function wp_response(
