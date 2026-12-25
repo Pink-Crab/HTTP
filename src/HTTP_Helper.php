@@ -117,6 +117,7 @@ class HTTP_Helper {
 	 * @param integer               $status  HTTP status code sent with the response.
 	 * @param array<string, string> $headers Response headers keyed by header name.
 	 * @param mixed                 $data    Payload passed straight to WP_HTTP_Response; may be array, object, string or null.
+	 * @phpstan-param int<100, 599> $status
 	 * @return WP_HTTP_Response              WordPress HTTP response built via HTTP::wp_response().
 	 */
 	public static function wp_response(
